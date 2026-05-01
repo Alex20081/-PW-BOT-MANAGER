@@ -1,0 +1,6 @@
+{
+  "name": "PW Discord Manager",
+  "description": "Bot to automatically manage and create categories, channels, and roles for a Perfect World Discord server.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

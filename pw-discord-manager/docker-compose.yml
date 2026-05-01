@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  pw-bot:
+    build: .
+    container_name: pw-manager-bot
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./database.json:/app/database.json
+      - ./uploads:/app/uploads
+    environment:
+      - NODE_ENV=production
